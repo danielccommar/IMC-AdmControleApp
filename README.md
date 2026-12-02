@@ -1,7 +1,7 @@
 # IMC – Controle do ADM
 
 App para os ADMs de divisão do Insanos MC: lê o cadastro, as mensalidades e os boletos do mês no sistema oficial
-e envia para o app da Regional, com prévia antes de qualquer envio.
+e envia para o site da Regional, com prévia antes de qualquer envio.
 
 Este repositório só tem os **instaladores** (em [Releases](../../releases)). Não tem código, senhas nem dados.
 
@@ -15,7 +15,7 @@ Você precisa de:
 - **Windows 10 ou 11** com o **Microsoft Edge** (já vem no Windows).
 - O seu **login e senha do sistema oficial** e acesso ao **código 2FA** (a imagem com o código que o sistema mostra).
 - O **código de configuração** que começa com `IMC1.`, enviado pelo Daniel em conversa privada. Ele diz qual é a
-  sua divisão e dá acesso ao app da Regional. **Não compartilhe esse código.**
+  sua divisão e dá acesso ao site da Regional. **Não compartilhe esse código.**
 
 ## Instalação
 
@@ -41,7 +41,7 @@ Você precisa de:
 | **Mensalidades** | Escolha o mês → lê quem pagou e quem está pendente e prepara a mensagem do grupo. |
 | **Boletos do mês** | **Ver boletos** mostra quem precisa de boleto (nada é emitido). **Emitir** pede confirmação, emite e abre a lista com um botão de WhatsApp por integrante. |
 
-Depois de cada leitura, confira a aba **Prévia** e clique em **Enviar ao Base44** para atualizar o app da Regional.
+Depois de cada leitura, confira a aba **Prévia** e clique em **Enviar ao site da Regional** para atualizá-lo.
 **Copiar mensagem do grupo** e **Abrir pasta dos arquivos** ficam embaixo.
 
 Enquanto o app trabalha, uma janela do Edge abre e navega sozinha: **não feche nem mexa nela** até o app terminar.
