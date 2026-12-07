@@ -5,8 +5,7 @@ e envia para o site da Regional, com prévia antes de qualquer envio.
 
 Este repositório só tem os **instaladores** (em [Releases](../../releases)). Não tem código, senhas nem dados.
 
-> **Versão de teste (v0.1).** Ainda sem instalador e sem assinatura digital: o Windows vai mostrar um aviso na
-> primeira vez (veja o passo 2).
+> **Versão de teste.** Ainda sem assinatura digital: o Windows mostra um aviso na primeira instalação (veja abaixo).
 
 ## Antes de começar
 
@@ -17,13 +16,25 @@ Você precisa de:
 - O **código de configuração** que começa com `IMC1.`, enviado pelo Daniel em conversa privada. Ele diz qual é a
   sua divisão e dá acesso ao site da Regional. **Não compartilhe esse código.**
 
-## Instalação
+## Instalação (uma vez só)
 
-1. Em [Releases](../../releases), baixe o arquivo **`IMC-AdmControle-win-x64.zip`** da versão mais recente.
-2. Clique com o botão direito no arquivo → **Extrair tudo…** → escolha uma pasta (por exemplo, `Documentos\IMC-AdmControle`).
-3. Abra a pasta e dê dois cliques em **`IMC-AdmControle.exe`**.
+1. Em [Releases](../../releases/latest), baixe **`IMC-AdmControle-win-Setup.exe`**.
+2. Dê dois cliques no arquivo.
    - Se aparecer **"O Windows protegeu o computador"**: clique em **Mais informações** → **Executar assim mesmo**.
-   - Dica: clique com o botão direito no `IMC-AdmControle.exe` → **Enviar para** → **Área de trabalho (criar atalho)**.
+3. O app instala sozinho, abre e cria atalhos na **área de trabalho** e no **menu Iniciar** ("IMC - Controle do ADM").
+
+**Atualizações:** ao abrir, o app verifica se há versão nova e **pergunta** se você quer atualizar. Clique em
+**Atualizar agora**: ele baixa, fecha e abre de novo já atualizado. A configuração, o login e o 2FA continuam salvos.
+
+**Quem usava a versão em zip (v0.1.x):** instale pelo `Setup.exe` uma vez e apague a pasta antiga. A configuração
+continua salva.
+
+<details>
+<summary>Sem permissão para instalar programas?</summary>
+
+Baixe **`IMC-AdmControle-win-Portable.zip`**, extraia numa pasta sua e abra o `IMC-AdmControle.exe` (essa versão não
+se atualiza sozinha: baixe o zip de novo a cada versão).
+</details>
 
 ## Primeira vez no app
 
