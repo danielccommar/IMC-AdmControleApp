@@ -66,7 +66,7 @@ Enquanto o app trabalha, uma janela do Edge abre e navega sozinha: **não feche 
 
 - Login e senha do sistema oficial e o código de configuração ficam no **Gerenciador de Credenciais do Windows**,
   só neste computador.
-- A sessão do sistema oficial fica em `%LOCALAPPDATA%\IMC-AdmControle`.
+- A sessão do sistema oficial, a configuração e os logs ficam em `%LOCALAPPDATA%\IMC-AdmControle-Dados`.
 - Os arquivos (CSV, JSON, mensagens, lista de boletos) têm **dados pessoais** dos integrantes: guarde numa pasta só
   sua e não compartilhe.
 - **Sair** (no app) apaga login, senha e sessão do sistema oficial deste computador.
